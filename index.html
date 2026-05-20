@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Primary Tags -->
+  <title>El Rincón del Café – Café Artesanal en Buenos Aires</title>
+  <meta name="description" content="El Rincón del Café es un café artesanal en Buenos Aires donde disfrutás cada taza con granos de especialidad tostados al momento. Visitanos y viví la experiencia." />
+  <meta name="keywords" content="café artesanal Buenos Aires, coffee shop, granos de especialidad, espresso, latte, café de especialidad Argentina" />
+  <meta name="author" content="El Rincón del Café" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://elrincondelcafe.com.ar/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://elrincondelcafe.com.ar/" />
+  <meta property="og:title" content="El Rincón del Café – Café Artesanal en Buenos Aires" />
+  <meta property="og:description" content="Granos de especialidad tostados al momento. Un espacio cálido para pausar el día y disfrutar el mejor café de Buenos Aires." />
+  <meta property="og:image" content="img/hero.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="El Rincón del Café – Café Artesanal en Buenos Aires" />
+  <meta name="twitter:description" content="Granos de especialidad tostados al momento. Un espacio cálido para pausar el día." />
+  <meta name="twitter:image" content="img/hero.png" />
+
+  <!-- Schema.org Structured Data (Local Business) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "El Rincón del Café",
+    "description": "Café artesanal con granos de especialidad tostados al momento en Buenos Aires.",
+    "url": "https://elrincondelcafe.com.ar",
+    "telephone": "+54-11-1234-5678",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Corrientes 1234",
+      "addressLocality": "Buenos Aires",
+      "addressRegion": "CABA",
+      "postalCode": "C1043",
+      "addressCountry": "AR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -34.6037,
+      "longitude": -58.3816
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday","Sunday"],
+        "opens": "08:00",
+        "closes": "22:00"
+      }
+    ],
+    "servesCuisine": "Coffee",
+    "priceRange": "$$",
+    "image": "https://elrincondelcafe.com.ar/img/interior.png"
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =================== HEADER / NAV =================== -->
+  <header class="site-header" id="inicio" role="banner">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-logo" aria-label="El Rincón del Café - Inicio">
+        <img src="img/logo.png" alt="Logo El Rincón del Café" width="48" height="48" />
+        <span class="nav-logo-text">El Rincón<br><strong>del Café</strong></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#menu" class="nav-link">Menú</a></li>
+        <li><a href="#horarios" class="nav-link">Horarios</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =================== HERO =================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="hero-eyebrow">☕ Café de Especialidad</p>
+        <h1 id="hero-title" class="hero-title">
+          El café perfecto<br>
+          <span class="hero-accent">para tu momento</span>
+        </h1>
+        <p class="hero-desc">
+          Granos seleccionados de origen único, tostados en pequeños lotes. 
+          Un espacio para pausar el día y disfrutar cada sorbo con calma.
+        </p>
+
+        <address class="hero-location" aria-label="Nuestra ubicación">
+          <span class="location-icon" aria-hidden="true">📍</span>
+          <div>
+            <span class="location-label">Nuestra ubicación</span>
+            <strong>Av. Corrientes 1234, Buenos Aires</strong>
+          </div>
+        </address>
+
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary" id="hero-cta-menu">Ver el Menú</a>
+          <a href="#nosotros" class="btn btn-secondary" id="hero-cta-about">Conocenos</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper" aria-hidden="true">
+        <div class="hero-image-glow"></div>
+        <img src="img/hero.png" alt="Taza de espresso negro sobre mesa de madera" class="hero-image" width="600" height="600" loading="eager" />
+      </div>
+    </section>
+
+    <!-- =================== FEATURES =================== -->
+    <section class="features" aria-label="Por qué elegirnos">
+      <div class="container">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🌱</div>
+          <h2 class="feature-title">Origen Responsable</h2>
+          <p class="feature-desc">Trabajamos directamente con productores de Colombia, Etiopía y Brasil para garantizar café de trazabilidad total.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🔥</div>
+          <h2 class="feature-title">Tostado Artesanal</h2>
+          <p class="feature-desc">Cada lote se tuesta en nuestra casa con curvas de temperatura personalizadas para resaltar los mejores perfiles.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🏡</div>
+          <h2 class="feature-title">Ambiente Acogedor</h2>
+          <p class="feature-desc">Un espacio pensado para que te sientas como en casa: tranquilo, cálido y sin apuros.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================== ABOUT =================== -->
+    <section class="about section-gap" id="nosotros" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-image-col">
+          <img src="img/interior.png" alt="Interior de El Rincón del Café con luz natural, mesas de madera y ambiente cálido" class="about-image" width="600" height="450" loading="lazy" />
+          <div class="about-badge" aria-label="Desde 2018">
+            <span class="badge-year">2018</span>
+            <span class="badge-text">En el barrio</span>
+          </div>
+        </div>
+        <div class="about-text-col">
+          <p class="section-eyebrow">Nuestra historia</p>
+          <h2 id="about-title" class="section-title">Más que un café,<br>un lugar para volver</h2>
+          <p class="about-desc">
+            Empezamos en 2018 con una idea simple: hacer el mejor café del barrio en un espacio donde la gente se sintiera cómoda para quedarse. Sin música estridente, sin apuros, sin compromisos con la calidad.
+          </p>
+          <p class="about-desc">
+            Hoy seguimos siendo el mismo local de siempre, con las mismas caras, los mismos productores y las mismas ganas de que cada taza sea especial. Lo único que cambió es que ahora también te enseñamos a prepararlo.
+          </p>
+          <a href="#menu" class="btn btn-primary" id="about-cta">Ver nuestro menú</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== MENU =================== -->
+    <section class="menu-section section-gap" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Lo que servimos</p>
+          <h2 id="menu-title" class="section-title">Nuestro Menú</h2>
+          <p class="section-subtitle">Bebidas preparadas con cuidado, ingredientes frescos y mucho amor por el café.</p>
+        </div>
+
+        <div class="menu-image-wrapper">
+          <img src="img/menu.png" alt="Selección de bebidas: espresso, latte con arte y cold brew sobre mesa de café" class="menu-image" width="900" height="500" loading="lazy" />
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" itemscope itemtype="https://schema.org/MenuItem">
+            <div class="menu-card-header">
+              <h3 class="menu-card-name" itemprop="name">Espresso</h3>
+              <span class="menu-card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="priceCurrency" content="ARS">$</span><span itemprop="price">900</span>
+              </span>
+            </div>
+            <p class="menu-card-desc" itemprop="description">Intenso y cremoso, con notas de chocolate amargo y frutos secos. El clásico de siempre.</p>
+          </article>
+
+          <article class="menu-card" itemscope itemtype="https://schema.org/MenuItem">
+            <div class="menu-card-header">
+              <h3 class="menu-card-name" itemprop="name">Cortado</h3>
+              <span class="menu-card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="priceCurrency" content="ARS">$</span><span itemprop="price">1.100</span>
+              </span>
+            </div>
+            <p class="menu-card-desc" itemprop="description">El equilibrio perfecto entre un espresso potente y un toque de leche cremosa. Sin vueltas.</p>
+          </article>
+
+          <article class="menu-card" itemscope itemtype="https://schema.org/MenuItem">
+            <div class="menu-card-header">
+              <h3 class="menu-card-name" itemprop="name">Flat White</h3>
+              <span class="menu-card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="priceCurrency" content="ARS">$</span><span itemprop="price">1.400</span>
+              </span>
+            </div>
+            <p class="menu-card-desc" itemprop="description">Doble ristretto con leche texturizada y arte latte. La versión más fina del café con leche.</p>
+          </article>
+
+          <article class="menu-card" itemscope itemtype="https://schema.org/MenuItem">
+            <div class="menu-card-header">
+              <h3 class="menu-card-name" itemprop="name">Cold Brew</h3>
+              <span class="menu-card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="priceCurrency" content="ARS">$</span><span itemprop="price">1.600</span>
+              </span>
+            </div>
+            <p class="menu-card-desc" itemprop="description">Infusión en frío durante 18 horas. Suave, dulce naturalmente y con mucha cafeína. Ideal para el verano.</p>
+          </article>
+
+          <article class="menu-card" itemscope itemtype="https://schema.org/MenuItem">
+            <div class="menu-card-header">
+              <h3 class="menu-card-name" itemprop="name">Latte</h3>
+              <span class="menu-card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="priceCurrency" content="ARS">$</span><span itemprop="price">1.300</span>
+              </span>
+            </div>
+            <p class="menu-card-desc" itemprop="description">Suave y cremoso, con espresso de especialidad y leche bien texturizada. Clásico que siempre entra bien.</p>
+          </article>
+
+          <article class="menu-card" itemscope itemtype="https://schema.org/MenuItem">
+            <div class="menu-card-header">
+              <h3 class="menu-card-name" itemprop="name">Chai Latte</h3>
+              <span class="menu-card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="priceCurrency" content="ARS">$</span><span itemprop="price">1.500</span>
+              </span>
+            </div>
+            <p class="menu-card-desc" itemprop="description">Para los que prefieren algo diferente. Especias, canela, jengibre y leche caliente. Sin café.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== HOURS =================== -->
+    <section class="hours-section section-gap" id="horarios" aria-labelledby="hours-title">
+      <div class="container">
+        <div class="hours-grid">
+          <div class="hours-text">
+            <p class="section-eyebrow">Cuándo encontrarnos</p>
+            <h2 id="hours-title" class="section-title">Horarios</h2>
+            <p class="hours-desc">Abrimos casi todos los días. El café siempre está listo para vos.</p>
+          </div>
+          <div class="hours-table-wrapper">
+            <table class="hours-table" aria-label="Horarios de atención">
+              <thead>
+                <tr>
+                  <th scope="col">Día</th>
+                  <th scope="col">Horario</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lunes a Viernes</td>
+                  <td><time datetime="07:30">7:30</time> – <time datetime="21:00">21:00</time></td>
+                </tr>
+                <tr>
+                  <td>Sábados</td>
+                  <td><time datetime="08:00">8:00</time> – <time datetime="22:00">22:00</time></td>
+                </tr>
+                <tr>
+                  <td>Domingos</td>
+                  <td><time datetime="08:00">8:00</time> – <time datetime="20:00">20:00</time></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== CONTACT =================== -->
+    <section class="contact-section section-gap" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Estamos cerca</p>
+          <h2 id="contact-title" class="section-title">Cómo llegar</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                <p>Av. Corrientes 1234, Buenos Aires<br>CABA, Argentina</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Teléfono</strong>
+                <p><a href="tel:+541112345678" class="contact-link">+54 11 1234-5678</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📧</span>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:hola@elrincondelcafe.com.ar" class="contact-link">hola@elrincondelcafe.com.ar</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📱</span>
+              <div>
+                <strong>Instagram</strong>
+                <p><a href="https://instagram.com/elrincondelcafe" class="contact-link" target="_blank" rel="noopener noreferrer">@elrincondelcafe</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-map" aria-label="Mapa de ubicación">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.016898284574!2d-58.38580122358!3d-34.60373737296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccace7b33e827%3A0xe68b38af06da11b0!2sAv.%20Corrientes%201234%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1700000000000!5m2!1ses!2sar"
+              width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de El Rincón del Café en Google Maps">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================== FOOTER =================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="Logo El Rincón del Café" width="36" height="36" />
+        <span>El Rincón del Café</span>
+      </div>
+      <p class="footer-tagline">Café de especialidad · Buenos Aires · Desde 2018</p>
+      <nav class="footer-nav" aria-label="Navegación del pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Menú</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <p class="footer-copy">© <span id="footer-year"></span> El Rincón del Café. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
